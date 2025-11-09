@@ -1,0 +1,167 @@
+  /* === Global Style === */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #0f0f0f, #1c1c1c 60%, #000 100%);
+      color: #ddd;
+      overflow-x: hidden;
+    }
+
+    /* === Navbar === */
+    .navbar {
+      background: rgba(20, 20, 20, 0.9) !important;
+      backdrop-filter: blur(8px);
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      letter-spacing: 3px;
+      color: #fff !important;
+      text-shadow: 0 0 8px #ff0080, 0 0 12px #7928ca;
+    }
+
+    /* === Hero Section === */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(120deg, #1c1c1c, #111, #1c1c1c);
+      background-size: 400% 400%;
+      animation: gradientMove 12s ease infinite;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      font-weight: 800;
+      text-shadow: 0 0 15px #ff0080, 0 0 25px #7928ca, 0 0 35px #00d2ff;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      color: #ccc;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* === Card Section === */
+    .card {
+      border: none;
+      border-radius: 15px;
+      background: #1e1e1e;
+      color: #eee;
+      box-shadow: 0 0 10px rgba(255,255,255,0.05);
+      transition: all 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 0 25px rgba(255, 0, 128, 0.7), 0 0 35px rgba(121, 40, 202, 0.6);
+    }
+
+    .card-title {
+      color: #ff4ecb;
+      text-shadow: 0 0 6px rgba(255,0,128,0.8);
+    }
+
+    /* === Footer === */
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      border-top: 1px solid #333;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    /* === Scroll Animation === */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    [data-animate].active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Tombol Aesthetic Neon */
+.btn-neon {
+  position: relative;
+  display: inline-block;
+  padding: 10px 25px;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 2px solid #ff0080;
+  border-radius: 30px;
+  background: transparent;
+  transition: 0.3s ease;
+  overflow: hidden;
+  box-shadow: 0 0 5px #ff0080, 0 0 15px #7928ca;
+}
+
+.btn-neon:hover {
+  color: #fff;
+  background: linear-gradient(135deg, #ff0080, #7928ca, #00d2ff);
+  box-shadow: 0 0 15px #ff0080, 0 0 25px #7928ca, 0 0 35px #00d2ff;
+  transform: translateY(-3px) scale(1.05);
+}
+
+/* Animasi kilau bergerak */
+.btn-neon::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.2);
+  transform: skewX(-25deg);
+}
+
+.btn-neon:hover::before {
+  animation: shine 0.8s forwards;
+}
+
+@keyframes shine {
+  0% { left: -100%; }
+  100% { left: 200%; }
+}
+
+/* Contact Us */
+#contact .form-control {
+  background-color: #111;
+  border: 1px solid #444;
+  color: #fff;
+  border-radius: 10px;
+}
+
+#contact .form-control:focus {
+  border-color: #ff00ff;
+  box-shadow: 0 0 10px #ff00ff;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+#contact label {
+  color: #bbb;
+}
+
+.text-neon {
+  color: #ff00ff;
+  text-shadow: 0 0 8px #ff00ff, 0 0 16px #ff00ff;
+}
